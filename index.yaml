@@ -2680,6 +2680,22 @@ entries:
     version: 0.4.2
   trivy-operator:
   - apiVersion: v2
+    appVersion: 0.37.0
+    created: "2026-12-07T10:20:40.914192794Z"
+    description: Keeps security report resources updated
+    digest: 4a0ba2c97dd546fad3d4cd13ebe8139b007876a30904ad50e92b779017bd8aca
+    keywords:
+    - aquasecurity
+    - trivyoperator
+    - trivy
+    name: trivy-operator
+    sources:
+    - https://github.com/aquasecurity/trivy-operator
+    type: application
+    urls:
+    - https://github.com/aquasecurity/helm-charts/releases/download/trivy-operator-0.39.0/trivy-operator-0.39.0.tgz
+    version: 0.39.0
+  - apiVersion: v2
     appVersion: 0.36.1
     created: "2026-10-29T08:11:35.411643521Z"
     description: Keeps security report resources updated
@@ -4823,4 +4839,4 @@ entries:
     urls:
     - https://github.com/aquasecurity/helm-charts/releases/download/trivy-operator-0.0.3/trivy-operator-0.0.3.tgz
     version: 0.0.3
-generated: "2026-12-01T11:43:27.88087553Z"
+generated: "2026-12-07T10:20:40.915639136Z"
